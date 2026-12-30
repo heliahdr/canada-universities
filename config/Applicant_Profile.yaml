@@ -1,0 +1,52 @@
+applicant:
+  full_name: null
+  citizenship: null
+  residence: null
+education:
+  degree: Bachelor's in Economics
+  university: null
+  country: null
+  graduation_status: null
+  graduation_date: null
+  duration_years: null
+  credits: null
+  gpa: null
+  gpa_scale: null
+academic_background:
+  calculus: null
+  linear_algebra: null
+  statistics: null
+  econometrics: null
+  microeconomics: null
+  macroeconomics: null
+  programming: null
+  research: null
+  publications: null
+  work_experience: null
+language_tests:
+  ielts_overall: null
+  ielts_listening: null
+  ielts_reading: null
+  ielts_writing: null
+  ielts_speaking: null
+  toefl: null
+  gre: null
+  gmat: null
+preferences:
+  destination: Canada
+  ranking: unrestricted
+  provinces: all
+  language: English
+  disciplines: all_eligible
+  degree_types: [Masters, Direct_PhD]
+  intake_years: [2027, 2028]
+  funding_requirement: unrestricted
+  tuition_limit_cad: null
+  fee_waiver_priority: high
+outreach:
+  financial_hardship_statement: null
+  tone: professional
+  attach_cv: false
+  automatic_sending: false
+privacy:
+  external_document_upload: false

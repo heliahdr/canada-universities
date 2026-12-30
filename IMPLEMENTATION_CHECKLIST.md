@@ -1,0 +1,14 @@
+# Implementation checklist
+- [ ] T00 Bootstrap — CLI help works; one smoke test passes; setup reproducible.
+- [ ] T01 Schema and migrations — Fresh DB, migration, FK/unique checks, history and backup round-trip pass.
+- [ ] T02 Acquisition and queue — Local fixtures prove throttling, Retry-After, denial handling, private URL rejection, resume and immutable snapshots.
+- [ ] T03 Institution registry — Fixture merge and ambiguity tests pass; live records only with actual source; unresolved retained.
+- [ ] T04 Program enumeration — Fixture directory with pagination, unrelated programs and duplicate streams enumerated correctly.
+- [ ] T05 Evidence and extraction — Unsupported excerpts rejected; zero budget prevents paid requests; selector misses flagged; private input not transmitted.
+- [ ] T06 Eligibility and Direct PhD — Tests cover named economics+prerequisites, any discipline, ambiguity, ineligibility, transfer, exceptional direct entry.
+- [ ] T07 Dates, money and contacts — Historical dates never confirmed as future; no invented emails; absent waiver policy not refusal; conflicts retained.
+- [ ] T08 Excel and five-school pilot — Workbook opens, formula injection blocked, evidence links work; actual pilot counts and pending queues reported.
+- [ ] T09 Pilot validation gate — No known critical unsupported verified claim; all discovered programs accounted for; unresolved gaps and costs disclosed. Stop for user approval.
+- [ ] T10 Approved nationwide crawl — Every registry entry receives status; interrupted jobs resume; cost/access constraints enforced.
+- [ ] T11 Coverage and final exports — Actual counts, coverage denominators, unresolved gaps, evidence and export date included. No unsupported completeness claim.
+- [ ] T12 Dashboard and outreach — UI opens with actual DB; draft export works; no invented hardship; no auto-send.

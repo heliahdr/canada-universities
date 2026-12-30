@@ -1,0 +1,14 @@
+# Open tasks
+- [ ] T00 Bootstrap
+- [ ] T01 Schema and migrations
+- [ ] T02 Source acquisition and persistent queue
+- [ ] T03 Registry discovery and audit
+- [ ] T04 Program enumeration
+- [ ] T05 Evidence-backed extraction
+- [ ] T06 Eligibility and direct PhD evaluation
+- [ ] T07 Deadlines, fees, contacts and funding
+- [ ] T08 Excel and pilot execution
+- [ ] T09 Pilot audit and approval gate
+- [ ] T10 Approved nationwide run
+- [ ] T11 Coverage audit and final exports
+- [ ] T12 Dashboard and outreach

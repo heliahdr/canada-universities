@@ -1,0 +1,38 @@
+research:
+  country: Canada
+  provinces: all
+  intake_years: [2027, 2028]
+  program_language: English
+  preserve_all_institutions: true
+  require_official_evidence: true
+  include_closed_deadlines: true
+  include_unpublished_intakes: true
+crawler:
+  max_concurrent_requests_per_domain: 1
+  min_delay_seconds: 2
+  pilot_max_fetch_attempts_per_institution: 3000
+  respect_robots_txt: true
+  respect_rate_limits: true
+  persistent_cache: true
+  resume_enabled: true
+  max_transient_retries: 2
+llm:
+  provider: none
+  model: null
+  max_daily_cost_usd: 0
+  max_run_cost_usd: 0
+  cache_enabled: true
+  deterministic_extraction_first: true
+  ambiguity_fallback: manual_review
+execution:
+  pilot_approval_required: true
+  nationwide_approval_required: true
+  private_document_access: false
+  automatic_email_sending: false
+pilot:
+  institutions:
+    - University of Toronto
+    - University of British Columbia
+    - Memorial University of Newfoundland
+    - Brandon University
+    - University of Northern British Columbia

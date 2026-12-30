@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "deny": [
+      "Read(./inputs/private/**)",
+      "Read(./inputs/CV.pdf)",
+      "Read(./inputs/Transcript.pdf)",
+      "Read(./.env)"
+    ]
+  }
+}

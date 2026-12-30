@@ -1,0 +1,1 @@
+These are runtime extraction prompt templates, not Python code. T05 should load these files explicitly or move them into src/admissions/extract/prompts with a documented path update. Do not duplicate their content in agent context. Use versioned schema and cache keys.

@@ -1,0 +1,2 @@
+# Package checks
+Performed during packaging: required starter files exist and are nonempty; YAML configuration and Claude front matter parse; JSON settings parse; task-linked specification files exist. The supplied reference documents are copied as-is. ZIP integrity verified after creation. Not checked: installed Claude Code/Codex version compatibility, application behavior, dependency installation, model availability, live university websites, nationwide coverage, actual crawl or API cost. No runnable application is included.
